@@ -30,4 +30,3 @@ One ticket owns the cohesive customer UI repair because the changed home and boo
 ## Next action
 
 The user's request to store a GO checkpoint authorizes M5-UI-T01 implementation/evidence and handoff. CK is a later independent review of its committed code checkpoint. Do not mark M5-W02 or M5 release complete from this ticket alone.
-
