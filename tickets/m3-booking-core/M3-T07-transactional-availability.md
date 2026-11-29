@@ -1,6 +1,6 @@
 # M3-T07 — transactional date protection and admin closure
 
-- State: awaiting_review ([GO checkpoint](../../checkpoints/M3-T07-transactional-availability-1981c95.md)); batch 5; milestone/work package M3 / M3-W07.
+- State: approved ([CK PASS](../../feedback/M3-T07-transactional-availability-1981c95-ck.md)); batch 5; milestone/work package M3 / M3-W07. GO checkpoint: [M3-T07](../../checkpoints/M3-T07-transactional-availability-1981c95.md); reviewed code commit: `1981c95d1d8bd487e78b830c5bab6d282a6e16d9`.
 - Code repository / exact source commit: `https://github.com/adityaa11/bride-assistant.git` / `fcaae2455308f10f2e46a0092fa097135b56994d`.
 - Authority: [Project Context](../../contexts/project.md), [Stack Context](../../contexts/stack.md), [Implementation Context](../../contexts/implementation.md), [M3 milestone](../../contexts/implementation/milestones/M3-booking-core.md), [architecture](../../contexts/implementation/architecture.md), [decisions](../../contexts/implementation/decisions.md), [verification](../../contexts/implementation/verification.md), and [M2 exit](../../contexts/implementation/milestones/M2-foundation.md#m2-exit--24-november-2026).
 - Local verification: disposable Docker PostgreSQL 18.7 and isolated rollback/factory data; local `DocumentStore` only if bytes are involved. Reuse M2-T01/T03 provider evidence unless this ticket changes a provider path or explicitly requires a remote behavior check.
