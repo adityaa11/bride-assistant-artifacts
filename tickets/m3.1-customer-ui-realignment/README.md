@@ -1,13 +1,13 @@
 # M3.1 live customer UI realignment — ticket set
 
-- Set ID: `BAP-M3.1-SET-01`; state `awaiting_review`; planning revision `1.0`; selected milestone/work package: [M3.1-W01](../../contexts/implementation/milestones/M3.1-customer-ui-realignment.md).
+- Set ID: `BAP-M3.1-SET-01`; state `approved`; planning revision `1.0`; selected milestone/work package: [M3.1-W01](../../contexts/implementation/milestones/M3.1-customer-ui-realignment.md).
 - Code repository / review target: `https://github.com/adityaa11/bride-assistant.git` / `2a895a4d384e3f736d451bc61d19f47a219e51fd`.
 - Authority: explicit user instruction to classify the customer UI repair as M3.1; [Project](../../contexts/project.md), [Stack](../../contexts/stack.md), [Implementation Context](../../contexts/implementation.md), [M3.1 milestone](../../contexts/implementation/milestones/M3.1-customer-ui-realignment.md), M1 T09/T10 rendered reference contract, approved M3-T03/T05/T07 interfaces and the user's browser annotations.
 - Pre-write inventory: artifact index clean; `checkpoints/.gitkeep`, `evidence/.gitkeep`, `feedback/.gitkeep`, `tickets/.gitkeep` pre-existing untracked and excluded. Reserved new paths: this README and `M3.1-T01-live-customer-ui.md`; no collision. The earlier M5-UI records are superseded in place as history, not review targets.
 
 | Ticket | Bounded outcome | State | Dependencies | Sequence |
 | --- | --- | --- | --- | --- |
-| [M3.1-T01](M3.1-T01-live-customer-ui.md) | Source-aligned live home and booking UI with authoritative data and long-content-safe form | awaiting_review | M1 T09/T10, M3-T03/T05/T07 CK PASS | Sole ticket; GO checkpoint at code `2a895a4`; CK next |
+| [M3.1-T01](M3.1-T01-live-customer-ui.md) | Source-aligned live home and booking UI with authoritative data and long-content-safe form | approved ([CK PASS](../../feedback/M3.1-T01-live-customer-ui-2a895a4-ck.md)) | M1 T09/T10, M3-T03/T05/T07 CK PASS | Sole ticket; GO checkpoint at code `2a895a4`; M5-W02 successor validation |
 
 One ticket owns the repair because both routes share the customer frame, live package projection, source visual language and browser regression boundary. The former M5-UI-T01 ticket had the same implementation and acceptance owner but the wrong milestone; it is superseded, not an independent second obligation. No M3 backend ticket is reopened.
 
