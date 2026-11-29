@@ -10,6 +10,7 @@
 | Architecture and code efficiency | M1.1 source/use-path audit, reproducible finding register, targeted measurement for efficiency claims, explicit dispositions, conditional ticket reviews, and direct M1 contract regressions | M1.1 before M2 execution |
 | Identity/authorization | Server-side role and cross-customer denial tests | M2 onward |
 | Lifecycle/availability | M3: same-key replay/changed-payload conflict, valid/invalid admin transitions and manual payment confirmation, admin closure without a booking, successful-booking reservation, initial pending non-reservation, pending-exception retention, cross-surface date projection, transaction/concurrency conflict and customer privacy. M4: approved cancellation releases and reschedule moves the existing reservation atomically with status/history. | M3/M4/M5 |
+| M3.1 live customer UI | Source-to-live home/booking comparison at 826px and 390px; zero own bookings, one published package, date selection, field alignment, long-content expansion and no horizontal overflow; preserve M3 server authority. | M3.1-T01 CK before M5-W02 consumes this surface |
 | Historic integrity | Immutable submitted form, package/promotion and final-price snapshots; append-only status history; promotion regression after catalogue changes | M3/M5 |
 | Private bytes/content | Every uploaded proof/content byte passes through `DocumentStore`; T07 proves shared policy/profile isolation, five-minute disposable lifecycle and controlled-clock eight-month/ten-year start events; M4 proves live adapter, scanner, hold, private denial, audit order, permission and PDF range behavior | T07 technical; M4 production integration |
 | Operations | Trusted environment identity and bidirectional adapter/data isolation; M5 account-backed database/object backup/restore, RPO/RTO ownership, runbooks and signals; M5-W05 explicit activation | M2/T07 technical, M5 production |
@@ -20,10 +21,10 @@
 - M1.1: audit findings are evidenced and disposed; accepted M1.1 refactors pass bounded review and preserve M1 behavior, visual fidelity, accessibility, security, and media boundaries; a justified no-refactor decision closes the conditional branch. Unresolved impact on M2 seams blocks exit.
 - M2: approved D-02/D-05/D-06, protected-route/role denial, migration and adapter-contract evidence. T07's shared proof foundation passed technical CK with explicit pending D-03 decisions; failure would block only its dependent technical consumers.
 - M3: [T01–T07 CK PASS and exit](milestones/M3-booking-core.md#m3-exit--29-november-2026) prove the local same-record, retry, snapshot, transition, closure/reservation, privacy and activation paths. M3 exit passes at `1981c95`; this does not claim deployment or provider adapter verification.
+- M3.1: independent CK reviews the live customer UI repair against M1 T09/T10 reference and user-approved deviations; no M3 backend migration or release claim.
 - M4: proof/content privacy, shared retention/hold/scanner behavior, request/approval and publication evidence; missing D-03 decisions keep production proof disabled.
 - M5: every Project Context acceptance row has a result; account-backed recovery and all five D-03 approvals are checked. M5-W05 alone authorizes production proof activation; critical authorization, privacy, lifecycle, availability or restore failure is no-go.
 
 ## Readiness split
 
 Implementation-context readiness is `ready` for M4 ticket planning from Project v3.3, Stack v1.5, approved M2/M2.1 handoffs and the M3 exit. M4 work must retain its own D-03, D-04, content-permission and provider gates where applicable. M5 remains gated by M4 and account-backed recovery and activation evidence. The local M3 exit does not authorize production proof media access or release.
-

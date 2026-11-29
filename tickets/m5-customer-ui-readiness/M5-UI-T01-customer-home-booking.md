@@ -1,6 +1,6 @@
 # M5-UI-T01 — source-aligned live customer home and booking UI
 
-- State: `awaiting_review`; GO checkpoint: [2a895a4](../../checkpoints/M5-UI-T01-customer-home-booking-2a895a4.md); batch: `BAP-M5-UI-SET-01`; milestone/work-package trace: M5-W02, customer home/booking repair slice.
+- State: `superseded` by [M3.1-T01](../m3.1-customer-ui-realignment/M3.1-T01-live-customer-ui.md) on explicit user correction; historical GO checkpoint retained, not eligible for CK; GO checkpoint: [2a895a4](../../checkpoints/M5-UI-T01-customer-home-booking-2a895a4.md); batch: `BAP-M5-UI-SET-01`; milestone/work-package trace: M5-W02, customer home/booking repair slice.
 - Code repository / planning source commit: `https://github.com/adityaa11/bride-assistant.git` / `856fa46b423d94f6d9fe57150c288871c256191c`.
 - Authority: [set index](README.md), [M5-W02](../../contexts/implementation/milestones/M5-release.md), M1 T09/T10 reference contract and mapped `home.html`/`booking.html`, approved M3-T03/T05/T07 interfaces, and the user's live browser annotations in the current task.
 - Dependencies: M1 customer reference baseline and M3-T03/T05/T07 CK PASS. Successor: M5-W02 critical-flow accessibility/responsive acceptance; no M5 release activation.
