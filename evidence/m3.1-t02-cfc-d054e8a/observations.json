@@ -1,0 +1,254 @@
+{
+  "clipboardSuccess": {
+    "selectedBookingId": "252a89f2-717d-4928-b536-85ca50793cb0",
+    "announcement": "Ringkasan booking berhasil disalin."
+  },
+  "clipboardUnavailable": {
+    "clipboardApi": "unavailable",
+    "announcement": "Tidak dapat menyalin otomatis. Silakan salin detail booking secara manual.",
+    "successAnnouncementAbsent": true
+  },
+  "bookingIntro1280": {
+    "breadcrumb": {
+      "x": 50,
+      "y": 146,
+      "font": "11px"
+    },
+    "eyebrow": {
+      "x": 50,
+      "y": 187
+    },
+    "title": {
+      "x": 50,
+      "y": 213
+    },
+    "description": {
+      "x": 50,
+      "y": 343.4375
+    },
+    "breadcrumbToEyebrowGap": 26,
+    "topPadding": 62
+  },
+  "historyIntro1280": {
+    "breadcrumb": {
+      "x": 50,
+      "y": 146,
+      "font": "11px"
+    },
+    "eyebrow": {
+      "x": 50,
+      "y": 187
+    },
+    "title": {
+      "x": 50,
+      "y": 213
+    },
+    "description": {
+      "x": 50,
+      "y": 285.71875
+    },
+    "breadcrumbToEyebrowGap": 26,
+    "topPadding": 62
+  },
+  "bookingIntro820": {
+    "breadcrumb": {
+      "x": 24,
+      "y": 135,
+      "font": "11px"
+    },
+    "eyebrow": {
+      "x": 24,
+      "y": 176
+    },
+    "title": {
+      "x": 24,
+      "y": 202
+    },
+    "description": {
+      "x": 24,
+      "y": 300.59375
+    },
+    "breadcrumbToEyebrowGap": 26,
+    "topPadding": 62
+  },
+  "historyIntro820": {
+    "breadcrumb": {
+      "x": 24,
+      "y": 135,
+      "font": "11px"
+    },
+    "eyebrow": {
+      "x": 24,
+      "y": 176
+    },
+    "title": {
+      "x": 24,
+      "y": 202
+    },
+    "description": {
+      "x": 24,
+      "y": 258.796875
+    },
+    "breadcrumbToEyebrowGap": 26,
+    "topPadding": 62
+  },
+  "bookingIntro390": {
+    "breadcrumb": {
+      "x": 14,
+      "y": 110,
+      "font": "11px"
+    },
+    "eyebrow": {
+      "x": 14,
+      "y": 151
+    },
+    "title": {
+      "x": 14,
+      "y": 177
+    },
+    "description": {
+      "x": 14,
+      "y": 317.390625
+    },
+    "breadcrumbToEyebrowGap": 26,
+    "topPadding": 41
+  },
+  "historyIntro390": {
+    "breadcrumb": {
+      "x": 14,
+      "y": 110,
+      "font": "11px"
+    },
+    "eyebrow": {
+      "x": 14,
+      "y": 151
+    },
+    "title": {
+      "x": 14,
+      "y": 177
+    },
+    "description": {
+      "x": 14,
+      "y": 233.796875
+    },
+    "breadcrumbToEyebrowGap": 26,
+    "topPadding": 41
+  },
+  "zoom": {
+    "scroll": 640,
+    "viewport": 640
+  },
+  "owner": {
+    "first": "252a89f2-717d-4928-b536-85ca50793cb0",
+    "second": "792eb272-3015-4a16-a987-314044fb475e",
+    "other": 404,
+    "anonymous": 401
+  },
+  "measurements": {
+    "390": {
+      "viewport": 390,
+      "scroll": 390,
+      "crumb": {
+        "x": 14,
+        "y": 110,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 14,
+        "y": 151
+      }
+    },
+    "640": {
+      "viewport": 640,
+      "scroll": 640,
+      "crumb": {
+        "x": 14,
+        "y": 110,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 14,
+        "y": 151
+      }
+    },
+    "641": {
+      "viewport": 641,
+      "scroll": 641,
+      "crumb": {
+        "x": 24,
+        "y": 135,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 176
+      }
+    },
+    "820": {
+      "viewport": 820,
+      "scroll": 820,
+      "crumb": {
+        "x": 24,
+        "y": 135,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 176
+      }
+    },
+    "821": {
+      "viewport": 821,
+      "scroll": 821,
+      "crumb": {
+        "x": 24,
+        "y": 146,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 187
+      }
+    },
+    "1050": {
+      "viewport": 1050,
+      "scroll": 1050,
+      "crumb": {
+        "x": 24,
+        "y": 146,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 187
+      }
+    },
+    "1051": {
+      "viewport": 1051,
+      "scroll": 1051,
+      "crumb": {
+        "x": 24,
+        "y": 146,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 187
+      }
+    },
+    "1280": {
+      "viewport": 1280,
+      "scroll": 1280,
+      "crumb": {
+        "x": 50,
+        "y": 146,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 50,
+        "y": 187
+      }
+    }
+  },
+  "listFailure": "PostgreSQL stopped; route rendered alert, not empty state"
+}
