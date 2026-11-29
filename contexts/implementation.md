@@ -51,7 +51,7 @@ The system boundary is Next.js/React/TypeScript, Better Auth, PostgreSQL, Zod, `
 | M2 | complete | [Foundation](implementation/milestones/M2-foundation.md) | M1.1 | T01–T07 CK `PASS`; technical exit recorded, with M4/M5 production gates retained. |
 | M2.1 | complete | [First-admin bootstrap](implementation/milestones/M2.1-first-admin-bootstrap.md) | M2-T03/T04/T05 | CK `PASS`; approved 0003 ERD and admin sign-in handoff. |
 | M3 | complete | [Booking core](implementation/milestones/M3-booking-core.md) | M2; M2.1 for W02/W06 admin activation | T01–T07 CK `PASS`; H-M3-07 reservation/date transaction and activated routes hand off to M4/M5. |
-| M3.1 | in_progress | [Live customer UI realignment](implementation/milestones/M3.1-customer-ui-realignment.md) | M3; M1 T09/T10/T11 UI reference | T01/T02 CK PASS; T03 ready for GO; M5-W02 consumes reviewed UI. |
+| M3.1 | in_progress | [Live customer UI realignment and shared package presentation](implementation/milestones/M3.1-customer-ui-realignment.md) | M3; M1 T04/T09/T10/T11 UI references | T01/T02 CK PASS; T03 ready for GO across live public/home/booking package displays; M5-W02 consumes reviewed UI. |
 | M4 | planned | [Evidence & publishing](implementation/milestones/M4-evidence-publishing.md) | M3; D-03/D-04 as applicable | Planning proof, exceptions, or published content; W03/W04 consume H-M3-07. |
 | M5 | planned | [Release readiness](implementation/milestones/M5-release.md) | M3, M4 | Preparing a release. |
 
