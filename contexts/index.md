@@ -2,13 +2,13 @@
 
 **PA-M2-T07-01 planning source binding:** https://github.com/adityaa11/bride-assistant.git at `ad10fb47284517d0a77bdc39d228764f03b4c630`.
 
-Source code repository / planning baseline: `https://github.com/adityaa11/bride-assistant.git` at `fcaae2455308f10f2e46a0092fa097135b56994d`.
+Source code repository / current M3 exit commit: `https://github.com/adityaa11/bride-assistant.git` at `1981c95d1d8bd487e78b830c5bab6d282a6e16d9` (M3 planning baseline: `fcaae2455308f10f2e46a0092fa097135b56994d`).
 
 | Artifact | Status | Purpose |
 | --- | --- | --- |
 | [Project Context](project.md) v3.3 | ready | Durable product definition, automatic non-overlapping booking promotions, admin date-closure and uploaded-media boundaries, governance, and acceptance basis for Bride Assistant Planner / Ranur Bridal Care. |
 | [Stack Context](stack.md) v1.5 | ready | Selected technology baseline reconciled with M2 technical exit, universal `DocumentStore` upload boundary, pending Neon production adapter, and production-aligned environment configurability. |
-| [Implementation Context](implementation.md) v3.3 | ready | M1/M1.1/M2 exits recorded; M2.1 first-admin bootstrap review and M3 automatic promotion baseline; M3–M5 package and gate routing, including PA-M2-T07-01's technical/policy/operational/activation split. Production payment-proof activation remains deferred. |
+| [Implementation Context](implementation.md) v3.4 | ready | M1/M1.1/M2/M2.1/M3 exits recorded; M4 exception planning consumes M3's shared reservation/date transaction. M4/M5 policy, provider, recovery and activation gates remain open. |
 
 ## Canonical use
 
