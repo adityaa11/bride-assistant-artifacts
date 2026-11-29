@@ -1,5 +1,7 @@
 # Milestone Map and Dependency Spine
 
+**M3.1-T03 planning source binding:** https://github.com/adityaa11/bride-assistant.git at `d054e8a18c63a22ed3298e883143b73832e8c610`.
+
 **PA-M2-T07-01 planning source binding:** https://github.com/adityaa11/bride-assistant.git at `ad10fb47284517d0a77bdc39d228764f03b4c630`.
 
 **Source code repository / M3 exit commit:** `https://github.com/adityaa11/bride-assistant.git` / `1981c95d1d8bd487e78b830c5bab6d282a6e16d9`.
@@ -11,7 +13,7 @@
 | M2 | Persistent auth, authorization, migrations, adapters, and T07 shared proof-policy foundation | Trusted identity/data foundation | D-01/D-02 and protected-boundary tests; T07 technical CK can precede D-03 approvals |
 | M2.1 | One-time first-admin credential and sealed bootstrap marker | Controlled admin entry for M3 | Committed 0003/CLI/ERD evidence and independent CK |
 | M3 | Authoritative catalogue, booking, snapshots, official transitions, and date protection — complete | Core booking integrity | [T01–T07 CK PASS and M3 exit](milestones/M3-booking-core.md#m3-exit--29-november-2026) |
-| M3.1 | Live customer home, booking and Booking Saya UI aligned to M1 references after M3 activation | Customer workflow clarity with authoritative data | [T01 CK PASS; T02 ready](milestones/M3.1-customer-ui-realignment.md) |
+| M3.1 | Live customer home, booking and Booking Saya UI aligned to M1 references after M3 activation | Customer workflow clarity with authoritative data | [T01/T02 CK PASS; T03 ready](milestones/M3.1-customer-ui-realignment.md) |
 | M4 | Private evidence, exceptions, and governed publishing | Proof flexibility, privacy, exceptions/content | H-M2-07-TECH for proof integration; D-03 policy/control approval before proof activation |
 | M5 | Release candidate with product and operational evidence | All acceptance outcomes | Provider recovery and explicit activation go/no-go |
 
