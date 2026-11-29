@@ -1,0 +1,149 @@
+{
+  "bookingIntro1280": {
+    "crumb": {
+      "x": 50,
+      "y": 146
+    },
+    "title": {
+      "x": 50,
+      "y": 213
+    }
+  },
+  "bookingIntro820": {
+    "crumb": {
+      "x": 24,
+      "y": 135
+    },
+    "title": {
+      "x": 24,
+      "y": 202
+    }
+  },
+  "bookingIntro390": {
+    "crumb": {
+      "x": 14,
+      "y": 110
+    },
+    "title": {
+      "x": 14,
+      "y": 177
+    }
+  },
+  "zoom": {
+    "scroll": 640,
+    "viewport": 640
+  },
+  "owner": {
+    "first": "1f09153c-7019-4e6c-8516-4c6abef89a32",
+    "second": "bf8fe387-4394-4c66-9d5c-1a6ad0800ad8",
+    "other": 404,
+    "anonymous": 401
+  },
+  "measurements": {
+    "390": {
+      "viewport": 390,
+      "scroll": 390,
+      "crumb": {
+        "x": 14,
+        "y": 110,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 14,
+        "y": 151
+      }
+    },
+    "640": {
+      "viewport": 640,
+      "scroll": 640,
+      "crumb": {
+        "x": 14,
+        "y": 110,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 14,
+        "y": 151
+      }
+    },
+    "641": {
+      "viewport": 641,
+      "scroll": 641,
+      "crumb": {
+        "x": 24,
+        "y": 135,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 176
+      }
+    },
+    "820": {
+      "viewport": 820,
+      "scroll": 820,
+      "crumb": {
+        "x": 24,
+        "y": 135,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 176
+      }
+    },
+    "821": {
+      "viewport": 821,
+      "scroll": 821,
+      "crumb": {
+        "x": 24,
+        "y": 146,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 187
+      }
+    },
+    "1050": {
+      "viewport": 1050,
+      "scroll": 1050,
+      "crumb": {
+        "x": 24,
+        "y": 146,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 187
+      }
+    },
+    "1051": {
+      "viewport": 1051,
+      "scroll": 1051,
+      "crumb": {
+        "x": 24,
+        "y": 146,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 24,
+        "y": 187
+      }
+    },
+    "1280": {
+      "viewport": 1280,
+      "scroll": 1280,
+      "crumb": {
+        "x": 50,
+        "y": 146,
+        "font": "11px"
+      },
+      "eyebrow": {
+        "x": 50,
+        "y": 187
+      }
+    }
+  },
+  "listFailure": "PostgreSQL stopped; route rendered alert, not empty state"
+}
