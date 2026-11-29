@@ -1,6 +1,6 @@
 # M5 customer UI readiness — bounded ticket set
 
-- Set ID: `BAP-M5-UI-SET-01`; state: `ready`; planning revision: `1.0`; selected work package: M5-W02, customer home and booking slice only.
+- Set ID: `BAP-M5-UI-SET-01`; state: `awaiting_review`; planning revision: `1.0`; selected work package: M5-W02, customer home and booking slice only.
 - Code repository / planning source commit: `https://github.com/adityaa11/bride-assistant.git` / `856fa46b423d94f6d9fe57150c288871c256191c`.
 - Authority: [Project](../../contexts/project.md), [Stack](../../contexts/stack.md), [Implementation Context](../../contexts/implementation.md), [M5-W02](../../contexts/implementation/milestones/M5-release.md), approved [M3 exit](../../contexts/implementation/milestones/M3-booking-core.md#m3-exit--29-november-2026), and the code repository's `docs/frontend/M1_REMAINING_UI_REFERENCE_CONTRACT.md` T09/T10 with `project's goal/UI Reference/home.html` and `booking.html`. The user's current browser annotations authorize the specific live-data, workflow-order, selected-package, and long-content corrections where the static reference differs.
 - Pre-write artifact status: index clean, no tracked modifications; pre-existing untracked `checkpoints/.gitkeep`, `evidence/.gitkeep`, `feedback/.gitkeep`, `tickets/.gitkeep` are excluded from this set. Reserved new paths: this README and `M5-UI-T01-customer-home-booking.md`; no collision.
@@ -10,7 +10,7 @@
 
 | Ticket | Outcome | State | Dependencies | Order |
 | --- | --- | --- | --- | --- |
-| [M5-UI-T01](M5-UI-T01-customer-home-booking.md) | Live customer home and booking UI aligned to the accepted references and the user's annotated corrections | ready | M1 T09/T10 reference contract; M3-T03/T05/T07 CK PASS | sole ticket, GO eligible |
+| [M5-UI-T01](M5-UI-T01-customer-home-booking.md) | Live customer home and booking UI aligned to the accepted references and the user's annotated corrections | awaiting_review | M1 T09/T10 reference contract; M3-T03/T05/T07 CK PASS | sole ticket, GO checkpoint submitted at code commit `2a895a4d384e3f736d451bc61d19f47a219e51fd`; next action is CK |
 
 One ticket owns the cohesive customer UI repair because the changed home and booking surfaces share the same frame, source-derived visual language, live package projection, and browser review boundary. Separate route tickets would duplicate the same shell and data-boundary proof. It adds desktop/mobile, long-content, empty-state and interaction evidence beyond the approved M3 functional checkpoints.
 
@@ -30,3 +30,4 @@ One ticket owns the cohesive customer UI repair because the changed home and boo
 ## Next action
 
 The user's request to store a GO checkpoint authorizes M5-UI-T01 implementation/evidence and handoff. CK is a later independent review of its committed code checkpoint. Do not mark M5-W02 or M5 release complete from this ticket alone.
+

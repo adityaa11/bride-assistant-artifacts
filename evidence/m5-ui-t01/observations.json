@@ -1,0 +1,29 @@
+{
+  "home-826": {
+    "stats": "Booking Aktif0Menunggu Konfirmasi0Jadwal TerdekatBelum ada",
+    "overflow": false,
+    "packageCards": 1
+  },
+  "booking-826": {
+    "steps": "01Pilih Tanggal02Pilih Paket03Lengkapi Detail",
+    "selected": "PAKET PILIHANIntimate Care",
+    "detail": "Pengalaman yang pas untuk intimate weddingHarga dasarRp 150.000Isi paket (1)Make Up",
+    "overflow": false
+  },
+  "home-390": {
+    "stats": "Booking Aktif0Menunggu Konfirmasi0Jadwal TerdekatBelum ada",
+    "overflow": false,
+    "packageCards": 1
+  },
+  "booking-390": {
+    "steps": "01Pilih Tanggal02Pilih Paket03Lengkapi Detail",
+    "selected": "PAKET PILIHANIntimate Care",
+    "detail": "Pengalaman yang pas untuk intimate weddingHarga dasarRp 150.000Isi paket (1)Make Up",
+    "overflow": false
+  },
+  "selection": {
+    "date": "15 Desember 2026",
+    "summary": "RINGKASAN PENGAJUAN15 Desember 2026Intimate Care · 3 jam pendampingan",
+    "submitDisabled": false
+  }
+}

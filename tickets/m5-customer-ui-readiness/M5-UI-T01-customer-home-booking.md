@@ -1,6 +1,6 @@
 # M5-UI-T01 — source-aligned live customer home and booking UI
 
-- State: `ready`; batch: `BAP-M5-UI-SET-01`; milestone/work-package trace: M5-W02, customer home/booking repair slice.
+- State: `awaiting_review`; GO checkpoint: [2a895a4](../../checkpoints/M5-UI-T01-customer-home-booking-2a895a4.md); batch: `BAP-M5-UI-SET-01`; milestone/work-package trace: M5-W02, customer home/booking repair slice.
 - Code repository / planning source commit: `https://github.com/adityaa11/bride-assistant.git` / `856fa46b423d94f6d9fe57150c288871c256191c`.
 - Authority: [set index](README.md), [M5-W02](../../contexts/implementation/milestones/M5-release.md), M1 T09/T10 reference contract and mapped `home.html`/`booking.html`, approved M3-T03/T05/T07 interfaces, and the user's live browser annotations in the current task.
 - Dependencies: M1 customer reference baseline and M3-T03/T05/T07 CK PASS. Successor: M5-W02 critical-flow accessibility/responsive acceptance; no M5 release activation.
@@ -40,3 +40,4 @@ Use set `RD-M5-UI-01/02/03`. `SEC-M5-UI-01` is a preserve-seam boundary, not a n
 Frontend-awareness State 2 / Mode A: source-derived Soft Rose Atelier; compare rendered source and implementation for hierarchy, wrapping, calendar/form geometry and responsive reflow. The user's explicit date-first step order and selected-package presentation supersede only those two source details. Use HTML/CSS/DOM guidance for labels, native controls, disclosure and wrapping; no unsafe HTML sink or new browser API. Capture the changed current surface anew; older M1 images are comparison baselines only.
 
 Run local `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`, `git diff --check`, and focused browser observations on the local Docker app. Reuse approved M3 backend integration evidence; do not rerun migrations or remote Vercel/Neon probes because neither provider path nor SQL changes. GO checkpoint must record exact commands/results, evidence paths, actual use paths, row closure and code commit. CK reviews independently; GO does not issue PASS.
+
