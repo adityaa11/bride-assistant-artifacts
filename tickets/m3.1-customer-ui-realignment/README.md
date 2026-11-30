@@ -9,7 +9,7 @@
 | --- | --- | --- | --- |
 | [M3.1-T01](M3.1-T01-live-customer-ui.md) | Live home/booking UI realignment | approved, [CK PASS](../../feedback/M3.1-T01-live-customer-ui-2a895a4-ck.md) | M3/M1 baseline → T01 UI result → M5-W02 |
 | [M3.1-T02](M3.1-T02-live-booking-saya.md) | Live Booking Saya and shared intro | approved, [CK PASS](../../feedback/M3.1-T02-live-booking-saya-d054e8a-ck.md) | T01 shell → T02 UI result → M5-W02 |
-| [M3.1-T03](M3.1-T03-signature-care-toggle.md) | Admin package Signature Care toggle, amended migration 0004 and published flag projection | planned: revised ERD proposal confirmed | M3 catalogue/admin/read → `H-M3.1-03` → T04 |
+| [M3.1-T03](M3.1-T03-signature-care-toggle.md) | Admin package Signature Care toggle, amended migration 0004 and published flag projection | [awaiting_review](../../checkpoints/M3.1-T03-signature-care-1da9618.md): GO submitted | M3 catalogue/admin/read → `H-M3.1-03` → T04 |
 | [M3.1-T04](M3.1-T04-shared-package-card.md) | Shared card; badge from flag, accent from odd/even position; preparation only | planned after T03 CK PASS | `H-M3.1-03` → `H-M3.1-04` → T05 |
 | [M3.1-T05](M3.1-T05-package-display-integration.md) | Activate shared card on `/` `#products` and `/beranda` `#packages` | planned after T04 CK PASS | `H-M3.1-04` → active `H-M3.1-05` → M5-W02 |
 
