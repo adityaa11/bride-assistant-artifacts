@@ -1,9 +1,9 @@
 # M4 evidence, exceptions, and governed publishing — ticket-set assessment
 
-- Set ID: `BAP-M4-SET-01`; state: **not-ready**; planning revision 0.3; selected milestone M4, work packages W01–W09.
+- Set ID: `BAP-M4-SET-01`; state: **not-ready**; planning revision 0.4; selected milestone M4, work packages W01–W09.
 - Source code: `https://github.com/adityaa11/bride-assistant.git` at `41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5`.
 - Authority: [Project Context](../../contexts/project.md), [Stack Context](../../contexts/stack.md), [Implementation Context](../../contexts/implementation.md), [M4 milestone](../../contexts/implementation/milestones/M4-evidence-publishing.md), [ordinary-route inventory](../../contexts/implementation/m4-route-control-inventory.md), [architecture](../../contexts/implementation/architecture.md), [decisions](../../contexts/implementation/decisions.md), and [verification](../../contexts/implementation/verification.md).
-- Direct accepted inputs: M2-T05 authorization and M2-T06 repository/DocumentStore contracts; H-M2-07-TECH and its CK-approved technical foundation; M2.1 admin entry; M3-T07 date transaction and M3 exit; M3.1 T01–T08 UI exit. This assessment creates no SQL migration, runnable ticket, code, GO authorization, or production activation. Three concrete SQL proposals and rendered before/after ERDs are now recorded in the [migration proposal](migration-proposal.md); explicit confirmation is pending.
+- Direct accepted inputs: M2-T05 authorization and M2-T06 repository/DocumentStore contracts; H-M2-07-TECH and its CK-approved technical foundation; M2.1 admin entry; M3-T07 date transaction and M3 exit; M3.1 T01–T08 UI exit. This assessment creates no SQL migration, runnable ticket, code, GO authorization, or production activation. The three original SQL proposals and rendered before/after ERDs are in the [migration proposal](migration-proposal.md); the newly requested [M4-SQL-04 outbox proposal](notification-outbox-proposal.md) has a separate rendered ERD and context-refresh gate. Explicit confirmation is pending for all SQL work.
 - Initial pre-write artifact status (revision 0.1): staged index empty, no tracked modifications; four pre-existing untracked paths: `checkpoints/.gitkeep`, `evidence/.gitkeep`, `feedback/.gitkeep`, `tickets/.gitkeep`. Reserved new path: `tickets/m4-evidence-publishing/README.md` only. No collision.
 
 ## Single-directory review package
@@ -19,6 +19,7 @@ All M4 proposal Markdown and its rendered ERDs are in this directory. Start with
 | [Help and customer directory](help-directory-proposal.md) | W08a/W08b D-04 split and W09 read-only/CRUD decision, with a rendered unchanged-schema ERD. |
 | [Execution and review](execution-review-proposal.md) | Dependency batches, actual use paths, fixture retirement and evidence gates. |
 | [Decision ledger](decision-ledger.md) | Every pending confirmation, accountable owner and dependent gate. |
+| [Shared outbox and in-app notifications](notification-outbox-proposal.md) | User-raised customer/admin notification gap, generic transaction/outbox consumer, source coverage, proposed M4-SQL-04 and rendered ERD. |
 
 ## Candidate registry and ownership
 
@@ -92,3 +93,7 @@ This set is **not-ready** under the ticket-set finalization gate: T01/T03/T04/T0
 ## Revision 0.3 — consolidated M4 review package (30 November 2026)
 
 The single-directory records above cover every M4 W01–W09 work package and its SQL, policy, product, route, security, UI and validation proposal. The decision ledger is the reviewer entry point. The set remains **not-ready** until the applicable explicit decisions are recorded; no runnable ticket, SQL migration, code or production activation is created by this package.
+
+## Revision 0.4 — notification and outbox planning gap (30 November 2026)
+
+The customer frame has a fixed empty notification bell and the admin frame has no bell; Stack Context explicitly deferred notifications. The user requested a generic pattern that consumes domain-specific events without replacing their audit trails. [This proposal](notification-outbox-proposal.md) defines transactional event capture, a generic outbox consumer and recipient inboxes, with [rendered before/after ERD](proposed-notification-erd.png). It is **new proposed scope**, not a frozen M4 ticket or accepted context amendment. Event coverage, recipients, retention and M4-SQL-04 require separate decisions; M5 would validate and observe the assembled path after authorization. Existing M4-SQL-01/02/03 definitions are unchanged.

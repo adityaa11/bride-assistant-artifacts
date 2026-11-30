@@ -44,3 +44,7 @@ Each material production function must have an actual production caller and an o
 | RC-M4-07 | Only W01's changed Neon Object Storage adapter receives the smallest provider-specific check; reuse approved M2 Vercel/Neon baseline for local tickets. M5-W03 owns account-backed recovery; M5-W05 owns release. |
 
 Future frozen tickets must map each accepted criterion to ticket-specific binary Review Contract rows, including security readiness IDs from the [set assessment](README.md). This table is a planning checklist, not a second acceptance contract. Use disposable local Docker PostgreSQL and local `DocumentStore` for tests. An actual deployment/provider claim requires its named remote evidence.
+
+## Proposed notification extension — not yet an accepted work package
+
+[Shared transactional outbox and customer/admin inbox proposal](notification-outbox-proposal.md) responds to the fixed-empty customer bell and absent admin notification control. After a product scope decision and accepted context refresh, split the durable outbox/domain-producer/worker owner from customer and admin inbox UI owners if each remains a bounded GO/CK review. The common writer consumes current domain-specific source IDs within the same transaction; the generic worker only reads the outbox. No audit table becomes the inbox, and no unsupported domain action is claimed as covered. M5-W01/W02 would validate both ordinary routes, while M5-W04 would observe worker lag/failures. M4-SQL-04 has a separate rendered ERD confirmation gate.

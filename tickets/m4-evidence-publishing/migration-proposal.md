@@ -64,3 +64,7 @@ The labels are proposed migration IDs, not filenames or graph entries. The exist
 The three diagrams name affected tables, PKs, FKs and relationship cardinalities. GO/CFC must later commit rendered **actual** ERDs for each migration, link each SQL file/version to its diagram, and compare the image to a fresh migrated disposable Docker PostgreSQL database; CK inspects that comparison. Disposable local `DocumentStore` and rollback/container fixtures prove empty, negative, concurrent and retry states without a seed migration. The changed Neon object adapter alone gets the smallest provider-specific remote check at its named gate. The approved M2 Vercel/Neon baseline is reused for all other tickets.
 
 **Approval is pending.** Please confirm or amend M4-SQL-01, M4-SQL-02 (including rejected-exception behavior), and M4-SQL-03 separately after reviewing their rendered ERDs. No SQL work proceeds on silence, ticket approval or a prior migration's confirmation.
+
+## Separate M4-SQL-04 proposal — shared outbox and inbox
+
+The user-raised notification requirement is recorded in the [shared outbox proposal](notification-outbox-proposal.md), with its own [rendered before/after ERD](proposed-notification-erd.png), definition, purpose, responsibilities and explicit confirmation gate. It adds new scope and does **not** revise or confirm M4-SQL-01/02/03. Any SQL migration or migration-dependent work on M4-SQL-04 waits for explicit confirmation and an accepted context refresh.

@@ -19,14 +19,17 @@
 | M4-DEC-D04-01 | Approve official WhatsApp E.164 number, handling procedure and configuration owner. | Accountable business owner/date/configuration and link evidence. | W08b live handoff; W08a honest unavailable state can proceed. |
 | M4-DEC-CUST-01 | Confirm the proposed read-only W09 customer directory boundary. | Product owner/date; fields, access and live history-link scope. | W09 ticket freeze. |
 | M4-DEC-CUST-02 | Define edit/delete ownership, immutable booking-history effect and retention/deletion authority if full CRUD is requested. | Product/privacy owners and explicit bounded decision. | Any later customer edit/delete ticket. |
+| M4-DEC-NOTIF-01 | Accept customer and admin in-app notification scope, the event/recipient matrix and the shared transactional writer + generic outbox consumer; refresh accepted Project/Stack/Implementation Context. | Product owner, dated scope and recipient decision; see [notification proposal](notification-outbox-proposal.md). | Any notification ticket freeze. |
+| M4-DEC-SQL-04 | Confirm or amend [M4-SQL-04 outbox/inbox schema](notification-outbox-proposal.md#m4-sql-04--proposed-durable-outboxinbox-schema) and its [rendered ERD](proposed-notification-erd.png). | User's explicit schema confirmation after diagram/explanation review; record exact revision. | SQL migration and dependent implementation. |
+| M4-DEC-NOTIF-02 | Decide admin recipient snapshot, actor self-notice, event types, retention, role-loss access and whether missing closure/catalogue/content CRUD audit sources must be added. | Product/privacy owner and domain owners; revised ERDs for any new SQL. | Complete event coverage and activation claims. |
 
 The SQL confirmation is **separate** from ticket approval, prior migration approvals and policy decisions. The four D-03 values do not authorize M5 release by themselves. Missing decisions fail only their dependent path; they do not silently authorize fixtures, inferred contact numbers, public proof access or customer-record deletion.
 
 ## Proposal review order
 
-1. Review all three rendered ERDs and [exact definitions, purposes and responsibilities](migration-proposal.md). Record confirmations or requested changes **separately**.
+1. Review the three original rendered ERDs and [exact definitions, purposes and responsibilities](migration-proposal.md), plus the separate [M4-SQL-04 rendered ERD and explanation](notification-outbox-proposal.md). Record confirmations or requested changes **separately**.
 2. Decide rejected-exception behavior and publication permission, then freeze only the corresponding bounded W03/W04 and W05/W06 tickets.
 3. Record D-03, D-04 and customer-directory decisions with their accountable owners; W08a may be scoped independently.
 4. M5-W03 supplies recovery. M5-W05 alone decides production proof/release activation.
 
-No SQL file, provider probe, production upload, deletion or public publication is authorized by this ledger.
+No SQL file, provider probe, production upload, deletion, public publication or notification activation is authorized by this ledger.
