@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="900" viewBox="0 0 1840 900" role="img">
+<title>Proposed M3.1-T03 Signature Care before and after ERD</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#9b6a75"/></marker></defs>
+<rect width="1840" height="900" fill="#fff9f7"/>
+<text x="36" y="45" font-family="Arial" font-size="29" font-weight="bold" fill="#623d4b">M3.1-T03 · proposed Signature Care migration</text>
+<text x="36" y="77" font-family="Arial" font-size="17" fill="#6a5b61">Only master_package gains one boolean. Existing foreign keys and cardinalities stay unchanged.</text>
+<rect x="20" y="100" width="880" height="748" rx="14" fill="#fffdfc" stroke="#e2ced1"/>
+<text x="45" y="139" font-family="Arial" font-size="21" font-weight="bold" fill="#704454">BEFORE · migrations 0001–0006</text>
+<rect x="70" y="164" width="780" height="148" rx="9" fill="#ffffff" stroke="#bda3aa" stroke-width="2"/>
+<rect x="70" y="164" width="780" height="34" rx="9" fill="#7d6470"/>
+<text x="82" y="188" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.master_package</text>
+<text x="82" y="221" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">id uuid PK</text>
+<text x="82" y="245" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">name, description, duration_minutes, base_price</text>
+<text x="82" y="269" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">published boolean; active boolean</text>
+<text x="82" y="293" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">signature_care: absent</text>
+<rect x="70" y="392" width="380" height="119" rx="9" fill="#ffffff" stroke="#bda3aa" stroke-width="2"/>
+<rect x="70" y="392" width="380" height="34" rx="9" fill="#7d6470"/>
+<text x="82" y="416" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.package_catalogue</text>
+<text x="82" y="449" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">PK (package_id, catalogue_id)</text>
+<text x="82" y="473" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">package_id FK → master_package.id</text>
+<text x="82" y="497" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">catalogue_id FK → catalogue.id</text>
+<rect x="470" y="392" width="380" height="119" rx="9" fill="#ffffff" stroke="#bda3aa" stroke-width="2"/>
+<rect x="470" y="392" width="380" height="34" rx="9" fill="#7d6470"/>
+<text x="482" y="416" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.package_bundle</text>
+<text x="482" y="449" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">PK (package_id, bundle_id)</text>
+<text x="482" y="473" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">package_id FK → master_package.id</text>
+<text x="482" y="497" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">bundle_id FK → bundle.id</text>
+<rect x="70" y="574" width="380" height="119" rx="9" fill="#ffffff" stroke="#bda3aa" stroke-width="2"/>
+<rect x="70" y="574" width="380" height="34" rx="9" fill="#7d6470"/>
+<text x="82" y="598" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.promotion_package</text>
+<text x="82" y="631" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">PK (promotion_id, package_id)</text>
+<text x="82" y="655" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">package_id FK → master_package.id</text>
+<text x="82" y="679" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">promotion_id FK → promotion.id</text>
+<rect x="470" y="574" width="380" height="119" rx="9" fill="#ffffff" stroke="#bda3aa" stroke-width="2"/>
+<rect x="470" y="574" width="380" height="34" rx="9" fill="#7d6470"/>
+<text x="482" y="598" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.booking</text>
+<text x="482" y="631" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">id uuid PK</text>
+<text x="482" y="655" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">package_id FK → master_package.id</text>
+<text x="482" y="679" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">promotion_id FK → promotion.id (nullable)</text>
+<path d="M 260 312 L 260 384" fill="none" stroke="#9b6a75" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="272" y="378" font-family="Arial" font-size="13" font-weight="bold" fill="#8c4d61">1 : 0..N</text>
+<path d="M 660 312 L 660 384" fill="none" stroke="#9b6a75" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="672" y="378" font-family="Arial" font-size="13" font-weight="bold" fill="#8c4d61">1 : 0..N</text>
+<path d="M 70 245 L 42 245 L 42 552 L 260 552 L 260 566" fill="none" stroke="#9b6a75" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="272" y="560" font-family="Arial" font-size="13" font-weight="bold" fill="#8c4d61">1 : 0..N</text>
+<path d="M 850 245 L 878 245 L 878 552 L 660 552 L 660 566" fill="none" stroke="#9b6a75" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="672" y="560" font-family="Arial" font-size="13" font-weight="bold" fill="#8c4d61">1 : 0..N</text>
+<text x="70" y="738" font-family="Arial" font-size="14" font-weight="normal" fill="#42363d">Other FK targets: catalogue.id PK; bundle.id PK; promotion.id PK.</text>
+<text x="70" y="765" font-family="Arial" font-size="14" font-weight="normal" fill="#42363d">Each target 1 : 0..N join rows; booking.promotion_id is optional.</text>
+<text x="70" y="802" font-family="Arial" font-size="14" font-weight="bold" fill="#704454">No relationship, PK, FK, price, or booking snapshot change.</text>
+<rect x="940" y="100" width="880" height="748" rx="14" fill="#fffdfc" stroke="#e2ced1"/>
+<text x="965" y="139" font-family="Arial" font-size="21" font-weight="bold" fill="#704454">AFTER · proposed 0007</text>
+<rect x="990" y="164" width="780" height="148" rx="9" fill="#ffffff" stroke="#ab6575" stroke-width="2"/>
+<rect x="990" y="164" width="780" height="34" rx="9" fill="#8c4d61"/>
+<text x="1002" y="188" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.master_package</text>
+<text x="1002" y="221" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">id uuid PK</text>
+<text x="1002" y="245" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">name, description, duration_minutes, base_price</text>
+<text x="1002" y="269" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">published boolean; active boolean</text>
+<text x="1002" y="293" font-family="Arial" font-size="15" font-weight="bold" fill="#734552">signature_care boolean NOT NULL DEFAULT false</text>
+<rect x="990" y="392" width="380" height="119" rx="9" fill="#ffffff" stroke="#bda3aa" stroke-width="2"/>
+<rect x="990" y="392" width="380" height="34" rx="9" fill="#7d6470"/>
+<text x="1002" y="416" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.package_catalogue</text>
+<text x="1002" y="449" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">PK (package_id, catalogue_id)</text>
+<text x="1002" y="473" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">package_id FK → master_package.id</text>
+<text x="1002" y="497" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">catalogue_id FK → catalogue.id</text>
+<rect x="1390" y="392" width="380" height="119" rx="9" fill="#ffffff" stroke="#bda3aa" stroke-width="2"/>
+<rect x="1390" y="392" width="380" height="34" rx="9" fill="#7d6470"/>
+<text x="1402" y="416" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.package_bundle</text>
+<text x="1402" y="449" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">PK (package_id, bundle_id)</text>
+<text x="1402" y="473" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">package_id FK → master_package.id</text>
+<text x="1402" y="497" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">bundle_id FK → bundle.id</text>
+<rect x="990" y="574" width="380" height="119" rx="9" fill="#ffffff" stroke="#bda3aa" stroke-width="2"/>
+<rect x="990" y="574" width="380" height="34" rx="9" fill="#7d6470"/>
+<text x="1002" y="598" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.promotion_package</text>
+<text x="1002" y="631" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">PK (promotion_id, package_id)</text>
+<text x="1002" y="655" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">package_id FK → master_package.id</text>
+<text x="1002" y="679" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">promotion_id FK → promotion.id</text>
+<rect x="1390" y="574" width="380" height="119" rx="9" fill="#ffffff" stroke="#bda3aa" stroke-width="2"/>
+<rect x="1390" y="574" width="380" height="34" rx="9" fill="#7d6470"/>
+<text x="1402" y="598" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">public.booking</text>
+<text x="1402" y="631" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">id uuid PK</text>
+<text x="1402" y="655" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">package_id FK → master_package.id</text>
+<text x="1402" y="679" font-family="Arial" font-size="15" font-weight="normal" fill="#42363d">promotion_id FK → promotion.id (nullable)</text>
+<path d="M 1180 312 L 1180 384" fill="none" stroke="#9b6a75" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1192" y="378" font-family="Arial" font-size="13" font-weight="bold" fill="#8c4d61">1 : 0..N</text>
+<path d="M 1580 312 L 1580 384" fill="none" stroke="#9b6a75" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1592" y="378" font-family="Arial" font-size="13" font-weight="bold" fill="#8c4d61">1 : 0..N</text>
+<path d="M 990 245 L 962 245 L 962 552 L 1180 552 L 1180 566" fill="none" stroke="#9b6a75" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1192" y="560" font-family="Arial" font-size="13" font-weight="bold" fill="#8c4d61">1 : 0..N</text>
+<path d="M 1770 245 L 1798 245 L 1798 552 L 1580 552 L 1580 566" fill="none" stroke="#9b6a75" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1592" y="560" font-family="Arial" font-size="13" font-weight="bold" fill="#8c4d61">1 : 0..N</text>
+<text x="990" y="738" font-family="Arial" font-size="14" font-weight="normal" fill="#42363d">Other FK targets: catalogue.id PK; bundle.id PK; promotion.id PK.</text>
+<text x="990" y="765" font-family="Arial" font-size="14" font-weight="normal" fill="#42363d">Each target 1 : 0..N join rows; booking.promotion_id is optional.</text>
+<text x="990" y="802" font-family="Arial" font-size="14" font-weight="bold" fill="#704454">No relationship, PK, FK, price, or booking snapshot change.</text>
+</svg>
