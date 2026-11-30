@@ -1,10 +1,24 @@
 # M4 evidence, exceptions, and governed publishing — ticket-set assessment
 
-- Set ID: `BAP-M4-SET-01`; state: **not-ready**; planning revision 0.2; selected milestone M4, work packages W01–W09.
+- Set ID: `BAP-M4-SET-01`; state: **not-ready**; planning revision 0.3; selected milestone M4, work packages W01–W09.
 - Source code: `https://github.com/adityaa11/bride-assistant.git` at `41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5`.
 - Authority: [Project Context](../../contexts/project.md), [Stack Context](../../contexts/stack.md), [Implementation Context](../../contexts/implementation.md), [M4 milestone](../../contexts/implementation/milestones/M4-evidence-publishing.md), [ordinary-route inventory](../../contexts/implementation/m4-route-control-inventory.md), [architecture](../../contexts/implementation/architecture.md), [decisions](../../contexts/implementation/decisions.md), and [verification](../../contexts/implementation/verification.md).
 - Direct accepted inputs: M2-T05 authorization and M2-T06 repository/DocumentStore contracts; H-M2-07-TECH and its CK-approved technical foundation; M2.1 admin entry; M3-T07 date transaction and M3 exit; M3.1 T01–T08 UI exit. This assessment creates no SQL migration, runnable ticket, code, GO authorization, or production activation. Three concrete SQL proposals and rendered before/after ERDs are now recorded in the [migration proposal](migration-proposal.md); explicit confirmation is pending.
-- Pre-write artifact status: staged index empty, no tracked modifications; four pre-existing untracked paths: `checkpoints/.gitkeep`, `evidence/.gitkeep`, `feedback/.gitkeep`, `tickets/.gitkeep`. Reserved new path: `tickets/m4-evidence-publishing/README.md` only. No collision.
+- Initial pre-write artifact status (revision 0.1): staged index empty, no tracked modifications; four pre-existing untracked paths: `checkpoints/.gitkeep`, `evidence/.gitkeep`, `feedback/.gitkeep`, `tickets/.gitkeep`. Reserved new path: `tickets/m4-evidence-publishing/README.md` only. No collision.
+
+## Single-directory review package
+
+All M4 proposal Markdown and its rendered ERDs are in this directory. Start with the [decision ledger](decision-ledger.md), then review the focused records below. These are planning proposals, not approved tickets or implementation authority.
+
+| Review record | What it resolves |
+| --- | --- |
+| [SQL migration proposal](migration-proposal.md) | M4-SQL-01/02/03 definitions, purpose, responsibilities and rendered before/after proof, exception and content ERDs. |
+| [Proof integration and controls](proof-controls-proposal.md) | W01/W02/W07 byte, review, retention, scanner, hold and D-03 handoffs. |
+| [Exception workflows](exception-workflows-proposal.md) | W03/W04 cancellation/reschedule path and explicit rejection choice. |
+| [Content and publication](content-publication-proposal.md) | W05/W06 durable admin content, media permission and public reads. |
+| [Help and customer directory](help-directory-proposal.md) | W08a/W08b D-04 split and W09 read-only/CRUD decision, with a rendered unchanged-schema ERD. |
+| [Execution and review](execution-review-proposal.md) | Dependency batches, actual use paths, fixture retirement and evidence gates. |
+| [Decision ledger](decision-ledger.md) | Every pending confirmation, accountable owner and dependent gate. |
 
 ## Candidate registry and ownership
 
@@ -13,7 +27,7 @@
 | M4-T01 / W01 | Neon Object Storage adapter, private byte retrieval and durable proof linkage/deletion port; one byte owner | M2-T06/H-M2-07-TECH → T02/T05; provider-path change requires the smallest account-backed adapter check | Rendered M4-SQL-01 proposal is available; explicit confirmation and exact operational adapter contract remain pending; production proof remains disabled under D-03. |
 | M4-T02 / W02 | Customer upload and admin review of the same proof record; review alone does not alter official booking status | T01 + M3 booking owner/admin services → W07/M5 | Blocked by T01; D-03 controls must fail closed, with release activation reserved to M5-W05. |
 | M4-T03 / W03 | Customer cancellation request and admin decision, including atomic reservation release only on approval | H-M3-07 → M5 route validation | Bounded domain outcome; has rendered M4-SQL-02 proposal; explicit confirmation, including rejection behavior, remains required before SQL-dependent GO. |
-| M4-T04 / W04 | Customer reschedule request and admin decision, including atomic old-date/new-date move | H-M3-07 → M5 route validation; parallel with T03 only if shared request contract is explicitly owned | Bounded domain outcome; has rendered M4-SQL-02 proposal; explicit confirmation, including rejection behavior, remains required before SQL-dependent GO. |
+| M4-T04 / W04 | Customer reschedule request and admin decision, including atomic old-date/new-date move | H-M3-07 → M5 route validation; sequence after T03 shared request schema; separate domain outcome | Bounded domain outcome; has rendered M4-SQL-02 proposal; explicit confirmation, including rejection behavior, remains required before SQL-dependent GO. |
 | M4-T05 / W05 | Authorized durable content CRUD and media association on /admin/content and /admin/events | M2 authorization/DocumentStore + T01 adapter → T06 | Draft management can be scoped technically; publication requires per-item permission basis, withdrawal and ownership rules. Rendered M4-SQL-03 proposal is available; explicit confirmation and publication-permission decision remain required. |
 | M4-T06 / W06 | Public published-only portfolio, testimonial and dated-event reads, including real All/Upcoming/Past filtering | T05 governed records → M5 | Blocked on T05 publication authority; no public proof or draft byte path. |
 | M4-T07 / W07 | Production proof control/policy validation and four accountable D-03 decisions | T01–T06 relevant controls + H-M2-07-TECH → M5-W03/W05 | Blocked on PDP, scanner, hold and statutory-classification approvals; recovery remains M5-W03. |
@@ -41,7 +55,7 @@ Additional tickets above are justified only by separate byte-provider, proof-rev
 | RD-M4-02 | `reuse-existing`: `shared/document-store.ts` owns put/read; local adapter is disposable and its keys confer no permission. | M2 contract; T01 implements Neon, T02/T05 consume. One production byte owner; no generic second store. |
 | RD-M4-03 | `reuse-existing`: H-M3-07 `lockDate`, reservation and closure transaction semantics. | M3 owns date invariant; T03/T04 consume, each with operation-specific atomic transition. |
 | RD-M4-04 | `keep-local`: proof review, content publication and booking exception approval have different asset, permission and audit lifecycles. | T02/T05/T03/T04 own their domain rule; shared authorization/byte/date primitives do not merge these policies. |
-| RD-M4-05 | `planning-required`: a common exception-request persistence contract for T03/T04 cannot be selected without the SQL model and lifecycle/rejection semantics. | Resolve in a single migration proposal; no speculative generic request registry. |
+| RD-M4-05 | `planning-required`: M4-SQL-02 proposes one shared exception-request ledger for T03/T04. | T03 would own and T04 would consume after explicit ERD and rejection-behavior confirmation; no speculative generic request registry. |
 
 ## Security readiness
 
@@ -74,3 +88,7 @@ This set is **not-ready** under the ticket-set finalization gate: T01/T03/T04/T0
 ## Revision 0.2 — rendered SQL proposal (30 November 2026)
 
 [M4-SQL-01/02/03 definitions, purposes, responsibilities and before/after ERDs](migration-proposal.md) are proposed for user review only. No migration or dependent implementation is authorized by this record. The exception-rejection behavior and one-batch-per-booking rule are explicit proposed choices; D-03 and publication permission decisions remain separate gates.
+
+## Revision 0.3 — consolidated M4 review package (30 November 2026)
+
+The single-directory records above cover every M4 W01–W09 work package and its SQL, policy, product, route, security, UI and validation proposal. The decision ledger is the reviewer entry point. The set remains **not-ready** until the applicable explicit decisions are recorded; no runnable ticket, SQL migration, code or production activation is created by this package.
