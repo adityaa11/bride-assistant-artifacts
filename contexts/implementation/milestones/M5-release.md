@@ -19,7 +19,7 @@
 **Exit:** traceability report, recovery/rollback evidence, runbooks, and critical checks pass. Failure means rework or a clearly scoped non-release; no silent progression.
 
 
-**M3.1 handoff (updated 30 November 2026):** T01/T02 CK PASS. T03 adds the admin Signature Care flag under the explicit ERD confirmation gate; T04 prepares the shared badge/parity card; T05 activates it on `/` and `/beranda`, excluding `/booking` selection. W02 consumes T01/T02/T05 reviewed live results. M3 core and M4 backend handoffs stay unchanged.
+**M3.1 handoff (updated 30 November 2026):** T01–T08 CK PASS and the local milestone exit is recorded. T03's Signature Care flag and actual ERD were reviewed; T04–T06 provide the live shared cards; T07 improves booking feedback; T08 corrects the public booking panel. W02 consumes these reviewed live results. M3 core and M4 backend handoffs stay unchanged.
 
 ## Audit handoff — 30 November 2026
 
