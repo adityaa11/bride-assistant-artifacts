@@ -13,7 +13,7 @@
 | M2 | Persistent auth, authorization, migrations, adapters, and T07 shared proof-policy foundation | Trusted identity/data foundation | D-01/D-02 and protected-boundary tests; T07 technical CK can precede D-03 approvals |
 | M2.1 | One-time first-admin credential and sealed bootstrap marker | Controlled admin entry for M3 | Committed 0003/CLI/ERD evidence and independent CK |
 | M3 | Authoritative catalogue, booking, snapshots, official transitions, and date protection — complete | Core booking integrity | [T01–T07 CK PASS and M3 exit](milestones/M3-booking-core.md#m3-exit--29-november-2026) |
-| M3.1 | T01/T02 approved UI; T03 admin Signature Care flag and proposed amended 0004; T04 shared odd/even card; T05 live public/home activation | Published package standardization with admin-controlled badge | [T03 confirmation hold; T04/T05 sequenced](milestones/M3.1-customer-ui-realignment.md) |
+| M3.1 | T01/T02 approved UI; T03 admin Signature Care flag and proposed amended 0004; T04 shared odd/even card; T05 live public/home activation | Published package standardization with admin-controlled badge | [T03 proposal confirmed; T04/T05 sequenced](milestones/M3.1-customer-ui-realignment.md) |
 | M4 | Private evidence, exceptions, and governed publishing | Proof flexibility, privacy, exceptions/content | H-M2-07-TECH for proof integration; D-03 policy/control approval before proof activation |
 | M5 | Release candidate with product and operational evidence | All acceptance outcomes | Provider recovery and explicit activation go/no-go |
 
