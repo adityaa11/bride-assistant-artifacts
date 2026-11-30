@@ -1,0 +1,39 @@
+{
+  "migrations": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005",
+    "0006"
+  ],
+  "bookingForm": {
+    "invalidLocalPostCount": 0,
+    "normalizedServerAcceptedCount": 4,
+    "serverFieldErrorFocused": true,
+    "successLinkColors": {
+      "text": "rgb(255, 250, 247)",
+      "background": "rgb(128, 74, 80)"
+    },
+    "successLinkContrast": 6.726869636868727,
+    "successLinkNavigated": true
+  },
+  "retry": {
+    "id": "7e3899c5-2190-43c6-acb2-45e8939a40fe",
+    "counts": {
+      "bookings": 1,
+      "events": 1
+    }
+  },
+  "promotion": {
+    "before": null,
+    "onStart": "03fcc036-1517-48cf-84c5-f71a98d6c10f",
+    "onEnd": "03fcc036-1517-48cf-84c5-f71a98d6c10f",
+    "after": null
+  },
+  "privacy": {
+    "anonymous": 401,
+    "other": 404,
+    "owner": 200
+  }
+}

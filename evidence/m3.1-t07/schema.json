@@ -1,0 +1,103 @@
+{
+  "migrations": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005",
+    "0006"
+  ],
+  "column": [
+    {
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "column_default": "false"
+    }
+  ],
+  "constraints": [
+    {
+      "source": "booking",
+      "contype": "f",
+      "target": "auth.\"user\"",
+      "columns": "{customer_id}"
+    },
+    {
+      "source": "booking",
+      "contype": "f",
+      "target": "master_package",
+      "columns": "{package_id}"
+    },
+    {
+      "source": "booking",
+      "contype": "f",
+      "target": "promotion",
+      "columns": "{promotion_id}"
+    },
+    {
+      "source": "booking",
+      "contype": "p",
+      "target": null,
+      "columns": "{id}"
+    },
+    {
+      "source": "master_package",
+      "contype": "p",
+      "target": null,
+      "columns": "{id}"
+    },
+    {
+      "source": "package_bundle",
+      "contype": "f",
+      "target": "bundle",
+      "columns": "{bundle_id}"
+    },
+    {
+      "source": "package_bundle",
+      "contype": "f",
+      "target": "master_package",
+      "columns": "{package_id}"
+    },
+    {
+      "source": "package_bundle",
+      "contype": "p",
+      "target": null,
+      "columns": "{package_id,bundle_id}"
+    },
+    {
+      "source": "package_catalogue",
+      "contype": "f",
+      "target": "catalogue",
+      "columns": "{catalogue_id}"
+    },
+    {
+      "source": "package_catalogue",
+      "contype": "f",
+      "target": "master_package",
+      "columns": "{package_id}"
+    },
+    {
+      "source": "package_catalogue",
+      "contype": "p",
+      "target": null,
+      "columns": "{package_id,catalogue_id}"
+    },
+    {
+      "source": "promotion_package",
+      "contype": "f",
+      "target": "master_package",
+      "columns": "{package_id}"
+    },
+    {
+      "source": "promotion_package",
+      "contype": "f",
+      "target": "promotion",
+      "columns": "{promotion_id}"
+    },
+    {
+      "source": "promotion_package",
+      "contype": "p",
+      "target": null,
+      "columns": "{promotion_id,package_id}"
+    }
+  ]
+}
