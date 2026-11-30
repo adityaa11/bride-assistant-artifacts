@@ -20,3 +20,7 @@
 
 
 **M3.1 handoff (updated 30 November 2026):** T01/T02 CK PASS. T03 adds the admin Signature Care flag under the explicit ERD confirmation gate; T04 prepares the shared badge/parity card; T05 activates it on `/` and `/beranda`, excluding `/booking` selection. W02 consumes T01/T02/T05 reviewed live results. M3 core and M4 backend handoffs stay unchanged.
+
+## Audit handoff — 30 November 2026
+
+W02's public UI validation also consumes M3.1-T08's corrected live booking panel and T06's shared-card result. W01/W02 must distinguish M4-W05/W06/W08/W09 still-planned fixture replacements from activated public/customer/admin capabilities. No release result may treat /bantuan, /admin/content, /admin/events or /admin/customers fixture behavior as live authority; event filters require a working dated published-event path or an honest unavailable state.

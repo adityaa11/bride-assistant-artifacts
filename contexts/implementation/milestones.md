@@ -18,3 +18,7 @@
 | M5 | Release candidate with product and operational evidence | All acceptance outcomes | Provider recovery and explicit activation go/no-go |
 
 `M1 → M1.1 → M2 → M2.1 → M3 → M3.1 → M4/M5`; M1–M3, including M2.1, have recorded exits. M4 exception/content branches can run in parallel after their stated M3/M2 prerequisites; cancellation and reschedule consume H-M3-07's reservation/date transaction. Detailed graphs are authoritative in each milestone file.
+
+## Audit allocation — 30 November 2026
+
+M3.1-W06/T08 repairs the stale public booking panel after accepted M3/M3.1 activation. M4-W05/W06 retain content/publication and dated event filtering; M4-W08 owns the D-04-gated live help handoff; M4-W09 records the unresolved admin customer directory/CRUD replacement. M5-W02 must consume T08's public evidence alongside T01/T02/T05/T06 before asserting public critical-flow UI readiness. These additions do not reopen M1–M3 CK decisions or imply M4 release authorization.
