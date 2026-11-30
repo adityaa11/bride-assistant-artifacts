@@ -23,7 +23,7 @@ M3-W01–W05 carry Project D8: reject same-package promotion date overlaps at ad
 | M2 — Authoritative foundation | Complete; technical exit `PASS` | None for M2 exit | [T01–T07 CK approvals and exit record](implementation/milestones/M2-foundation.md#m2-exit--24-november-2026). |
 | M2.1 — First-admin bootstrap | Complete; CK `PASS` | None | [M2.1-T01 CK](../feedback/M2.1-T01-first-admin-bootstrap-fcaae24-ck.md), confirmed 0003 proposal and actual ERD. |
 | M3 — Authoritative booking core | Complete; T01–T07 CK `PASS` | None for M3 exit | [M3 exit](implementation/milestones/M3-booking-core.md#m3-exit--29-november-2026) and H-M3-07 at `1981c95`. |
-| [M3.1 — live customer UI realignment](implementation/milestones/M3.1-customer-ui-realignment.md) | T01/T02 CK PASS; T03 ready; M3 core exit remains complete | None for bounded UI repair | M3-T03/T05/T07 CK PASS, M1 T09/T10/T11 references, T01 reviewed at `2a895a4`, T02 at `d054e8a`. |
+| [M3.1 — live customer UI realignment](implementation/milestones/M3.1-customer-ui-realignment.md) | T01/T02 CK PASS; T03 ready, T04 planned after T03; M3 core exit remains complete | None for bounded UI repair | M3-T03/T05/T07 CK PASS, M1 T09/T10/T11 references, T01 reviewed at `2a895a4`, T02 at `d054e8a`. |
 | M4–M5 | M4 planning may continue in parallel; M5 remains planned | D-03/D-04 as applicable to activation | M3/M2 handoffs, H-M3-07 reservation/date transaction for exceptions, and direct production-hardening gates. |
 
 ## Target-product baseline
@@ -51,7 +51,7 @@ The system boundary is Next.js/React/TypeScript, Better Auth, PostgreSQL, Zod, `
 | M2 | complete | [Foundation](implementation/milestones/M2-foundation.md) | M1.1 | T01–T07 CK `PASS`; technical exit recorded, with M4/M5 production gates retained. |
 | M2.1 | complete | [First-admin bootstrap](implementation/milestones/M2.1-first-admin-bootstrap.md) | M2-T03/T04/T05 | CK `PASS`; approved 0003 ERD and admin sign-in handoff. |
 | M3 | complete | [Booking core](implementation/milestones/M3-booking-core.md) | M2; M2.1 for W02/W06 admin activation | T01–T07 CK `PASS`; H-M3-07 reservation/date transaction and activated routes hand off to M4/M5. |
-| M3.1 | in_progress | [Live customer UI realignment and shared package presentation](implementation/milestones/M3.1-customer-ui-realignment.md) | M3; M1 T04/T09/T10/T11 UI references | T01/T02 CK PASS; T03 ready for GO across live public/home/booking package displays; M5-W02 consumes reviewed UI. |
+| M3.1 | in_progress | [Live customer UI realignment and shared package presentation](implementation/milestones/M3.1-customer-ui-realignment.md) | M3; M1 T04/T09/T10/T11 UI references | T01/T02 CK PASS; T03 shared component ready for GO, T04 public/home activation planned; M5-W02 consumes T04-reviewed UI. |
 | M4 | planned | [Evidence & publishing](implementation/milestones/M4-evidence-publishing.md) | M3; D-03/D-04 as applicable | Planning proof, exceptions, or published content; W03/W04 consume H-M3-07. |
 | M5 | planned | [Release readiness](implementation/milestones/M5-release.md) | M3, M4 | Preparing a release. |
 

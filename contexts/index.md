@@ -10,7 +10,7 @@ Source code repository / current M3 exit commit: `https://github.com/adityaa11/b
 | --- | --- | --- |
 | [Project Context](project.md) v3.3 | ready | Durable product definition, automatic non-overlapping booking promotions, admin date-closure and uploaded-media boundaries, governance, and acceptance basis for Bride Assistant Planner / Ranur Bridal Care. |
 | [Stack Context](stack.md) v1.5 | ready | Selected technology baseline reconciled with M2 technical exit, universal `DocumentStore` upload boundary, pending Neon production adapter, and production-aligned environment configurability. |
-| [Implementation Context](implementation.md) v3.6 | ready | M1/M1.1/M2/M2.1/M3 exits recorded; M3.1 shared package-presentation T03 ready; M4 exception planning consumes M3's shared reservation/date transaction. M4/M5 policy, provider, recovery and activation gates remain open. |
+| [Implementation Context](implementation.md) v3.6 | ready | M1/M1.1/M2/M2.1/M3 exits recorded; M3.1 shared package component T03 ready; route integration T04 planned; M4 exception planning consumes M3's shared reservation/date transaction. M4/M5 policy, provider, recovery and activation gates remain open. |
 
 ## Canonical use
 
