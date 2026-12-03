@@ -1,14 +1,14 @@
 # DTV-M4-D08-A evidence index
 
-**Verdict: BLOCKED** pending a designated isolated Neon Object Storage test resource. Local dependency, typecheck, build and disposable byte checks passed; the original lockfile has one existing critical npm advisory. No provider case was executed.
+**Current verdict: FEASIBLE_WITH_REQUIRED_CHANGES.** An isolated Singapore Neon project and private bucket were tested with synthetic data. Conditional destination CopyObject ignored a signed `If-None-Match: *`; unique protected keys and transactional authoritative selection are required. The user chose to keep the empty test project for planning review.
 
-- [Scope, source binding, findings and recommendation](scope-and-verdict.md)
-- [Machine-readable local results and V01–V18 case records](execution.json)
-- [Exact package versions and npm integrity values](dependency-lock-record.json)
-- [Reproduction and provider test plan](reproduction.md)
+- [Provider-backed V01–V18 result and recommendation](provider-verification.md)
+- [Machine-readable provider case records](provider-results.json)
+- [Provider resource cleanup state](provider-cleanup.md)
+- [Exact dependency versions and npm integrity values](dependency-lock-record.json)
+- [Reproduction guide](reproduction.md)
 - [Proposed DocumentStore amendment](interface-amendment.md)
+- Historical first pass: [scope and access-blocked verdict](scope-and-verdict.md), [machine-readable local results](execution.json), [local cleanup](cleanup.md)
 
-This is verification-only evidence. It does not authorize GO M4, SQL migrations, production activation or a change to the approved stack.
-
-- [Cleanup and repository cleanliness](cleanup.md)
+This evidence is for planning review. It does not authorize GO M4, SQL migrations or production activation.
 

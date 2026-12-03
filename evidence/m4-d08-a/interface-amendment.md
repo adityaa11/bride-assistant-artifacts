@@ -17,3 +17,7 @@ interface DirectUploadPort {
 `promote` must copy to a fresh protected key that browser credentials cannot write, verify destination bytes and SHA-256, then let a database transaction select that key as authoritative. A retry uses a new key or a proven conditional destination write. Finalization must be idempotent by reservation ID and reject stale state. SQL transactions coordinate metadata, not already-issued external writes. Orphan incoming/protected objects and late uploads require a retryable reconciler. Deletion remains an injected lifecycle port and must report attempts honestly; metadata and booking history have their separate retention responsibilities.
 
 Provider confirmation is required for POST support, exact size rejection, conditional copy/write, private reads, byte ranges, CORS and removal semantics before narrowing this proposal into an implementation contract. No SQL migration is defined here.
+
+## Provider finding (3 December 2026)
+
+The isolated Neon test accepted presigned POST policies and enforced the tested upload size and key constraints. It accepted two destination CopyObject writes even with a signed `If-None-Match: *` header. The implementation contract must therefore require a fresh protected destination key per attempt and transactional selection of one authoritative key; conditional CopyObject cannot be the concurrency guard. Incoming POST authorizations were replayable, so finalization must prevent replayed incoming bytes from replacing protected bytes and must reconcile late uploads after cleanup.

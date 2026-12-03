@@ -1,0 +1,7 @@
+# Provider resource and repository cleanup
+
+The isolated Neon project and private bucket were created only for DTV-M4-D08-A on 3 December 2026. The original production project was untouched. Synthetic objects were created under a unique `dtv-m4-d08-a/` prefix. The final authenticated bucket list at `2026-12-03T14:32:12.371Z` found zero objects after cleanup. The private test bucket has a restrictive CORS rule allowing only the local test origin; its original wildcard rule was replaced during V15. This does not affect the production bucket.
+
+The user chose to keep the isolated project for planning review. The temporary local copy of its credential file was removed at `2026-12-03T14:34:52.4521818Z`; the project credential remains active in Neon. The uniquely named provider-test workspace and dependencies were removed at `2026-12-03T14:34:28.3215159Z`. The provider results remain valid against the tested project state and source commit; a later provider update warrants a fresh check. Do not infer permanent erasure or backup deletion from the empty bucket list.
+
+The application source remains read only and clean at `41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5`; the earlier nine-file hash capture is in `execution.json`. The provider harness, dependencies and synthetic inputs were disposed with the temporary workspace. No SQL migration, production adapter or application route was written or run.

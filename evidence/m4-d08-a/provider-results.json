@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "runId": "DTV-M4-D08-A-provider-2026-12-03",
+  "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+  "overallVerdict": "FEASIBLE_WITH_REQUIRED_CHANGES",
+  "configuration": {
+    "project": "isolated D08-A Singapore project",
+    "bucket": "private disposable bucket",
+    "region": "ap-southeast-1",
+    "node": "24.22.3",
+    "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+  },
+  "caseCounts": {
+    "BLOCKED": 0,
+    "PASS": 17,
+    "NOT RUN": 0,
+    "FAIL": 1
+  },
+  "providerCases": [
+    {
+      "id": "V01",
+      "expected": "S3 client connects and authenticates to isolated bucket",
+      "actual": "ListObjectsV2 returned 200 with zero objects before tests; authenticated PUT returned 200",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:22:55.375Z",
+      "sanitizedStatus": 200,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS"
+    },
+    {
+      "id": "V02",
+      "expected": "Presigned POST accepted",
+      "actual": "HTTP 204, Head 200",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:24:53.935Z",
+      "sanitizedStatus": 204,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V02",
+        "expected": "Presigned POST accepted",
+        "actual": "HTTP 204, Head 200",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:24:53.935Z",
+        "status": 204,
+        "errorCode": null
+      }
+    },
+    {
+      "id": "V03",
+      "expected": "10485760 bytes accepted",
+      "actual": "HTTP 204, stored 10485760 bytes",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:06.357Z",
+      "sanitizedStatus": 204,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V03",
+        "expected": "10485760 bytes accepted",
+        "actual": "HTTP 204, stored 10485760 bytes",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:06.357Z",
+        "status": 204,
+        "errorCode": null,
+        "storedBytes": 10485760
+      }
+    },
+    {
+      "id": "V04",
+      "expected": "10485761 bytes rejected",
+      "actual": "HTTP 400, Head 404",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:15.61Z",
+      "sanitizedStatus": 400,
+      "errorCode": "InvalidArgument",
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V04",
+        "expected": "10485761 bytes rejected",
+        "actual": "HTTP 400, Head 404",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:15.61Z",
+        "status": 400,
+        "errorCode": "InvalidArgument",
+        "headStatus": 404
+      }
+    },
+    {
+      "id": "V05",
+      "expected": "1025 bytes rejected by 1024-byte reservation",
+      "actual": "HTTP 400, Head 404",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:15.9Z",
+      "sanitizedStatus": 400,
+      "errorCode": "InvalidArgument",
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V05",
+        "expected": "1025 bytes rejected by 1024-byte reservation",
+        "actual": "HTTP 400, Head 404",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:15.9Z",
+        "status": 400,
+        "errorCode": "InvalidArgument",
+        "headStatus": 404
+      }
+    },
+    {
+      "id": "V06",
+      "expected": "Changed key and policy rejected",
+      "actual": "key HTTP 403; policy HTTP 400",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:16.256Z",
+      "sanitizedStatus": [
+        403,
+        400
+      ],
+      "errorCode": [
+        "AccessDenied",
+        "InvalidArgument"
+      ],
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V06",
+        "expected": "Changed key and policy rejected",
+        "actual": "key HTTP 403; policy HTTP 400",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:16.256Z",
+        "keyStatus": 403,
+        "keyCode": "AccessDenied",
+        "policyStatus": 400,
+        "policyCode": "InvalidArgument"
+      }
+    },
+    {
+      "id": "V07",
+      "expected": "Expired authorization rejected",
+      "actual": "HTTP 403, Head 404",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:19.112Z",
+      "sanitizedStatus": 403,
+      "errorCode": "AccessDenied",
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V07",
+        "expected": "Expired authorization rejected",
+        "actual": "HTTP 403, Head 404",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:19.112Z",
+        "status": 403,
+        "errorCode": "AccessDenied",
+        "headStatus": 404
+      }
+    },
+    {
+      "id": "V08",
+      "expected": "Unsigned private object retrieval denied",
+      "actual": "Unsigned GET returned 403; signed and SDK GET returned exact synthetic bytes",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:22:56.079Z",
+      "sanitizedStatus": 403,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS"
+    },
+    {
+      "id": "V09",
+      "expected": "Head/Get/Copy work",
+      "actual": "Head 200, Get 200, Copy 200, destination Head 200",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:20.123Z",
+      "sanitizedStatus": 200,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V09",
+        "expected": "Head/Get/Copy work",
+        "actual": "Head 200, Get 200, Copy 200, destination Head 200",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:20.123Z",
+        "headStatus": 200,
+        "getStatus": 200,
+        "copyStatus": 200
+      }
+    },
+    {
+      "id": "V10",
+      "expected": "Protected bytes have expected SHA-256",
+      "actual": "SHA-256 matches: true",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:20.243Z",
+      "sanitizedStatus": 200,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V10",
+        "expected": "Protected bytes have expected SHA-256",
+        "actual": "SHA-256 matches: true",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:20.243Z",
+        "status": 200,
+        "sha256Matches": true
+      }
+    },
+    {
+      "id": "V11",
+      "expected": "Characterize replay and protected-byte stability",
+      "actual": "replay accepted: true; copied protected bytes stable: true This is a characterization pass, not a one-time-token guarantee.",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:21.656Z",
+      "sanitizedStatus": null,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V11",
+        "expected": "Characterize replay and protected-byte stability",
+        "actual": "replay accepted: true; copied protected bytes stable: true",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:21.656Z",
+        "firstStatus": 204,
+        "replayStatus": 204,
+        "replayAccepted": true,
+        "protectedStable": true
+      }
+    },
+    {
+      "id": "V12",
+      "expected": "Incoming browser authorization cannot write protected key",
+      "actual": "tampered POST HTTP 403; protected bytes stable: true",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:21.827Z",
+      "sanitizedStatus": 403,
+      "errorCode": "AccessDenied",
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V12",
+        "expected": "Incoming browser authorization cannot write protected key",
+        "actual": "tampered POST HTTP 403; protected bytes stable: true",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:21.827Z",
+        "status": 403,
+        "errorCode": "AccessDenied"
+      }
+    },
+    {
+      "id": "V13",
+      "expected": "Exactly one conditional destination write succeeds",
+      "actual": "statuses 200,200; destination B",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:22.377Z",
+      "sanitizedStatus": [
+        200,
+        200
+      ],
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "FAIL",
+      "details": {
+        "id": "V13",
+        "expected": "Exactly one conditional destination write succeeds",
+        "actual": "statuses 200,200; destination B",
+        "verdict": "FAIL",
+        "atUtc": "2026-12-03T14:25:22.377Z",
+        "statuses": [
+          200,
+          200
+        ],
+        "destinationByte": "B",
+        "conditionRetest": {
+          "windowUtc": "2026-12-03T14:32:09.8180279Z to 2026-12-03T14:32:11.2783511Z",
+          "copyStatuses": [
+            200,
+            200
+          ],
+          "copyRequestHeader": "if-none-match: *",
+          "putStatuses": [
+            200,
+            412
+          ],
+          "putRequestHeader": "if-none-match: *",
+          "uniqueDestinationFallback": "two copies to distinct protected keys returned 200 and remained unchanged after incoming overwrite"
+        }
+      }
+    },
+    {
+      "id": "V14",
+      "expected": "Authorized PDF range returns first five bytes",
+      "actual": "HTTP 206, Content-Range bytes 0-4/57, bytes match: true",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:22.484Z",
+      "sanitizedStatus": 206,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V14",
+        "expected": "Authorized PDF range returns first five bytes",
+        "actual": "HTTP 206, Content-Range bytes 0-4/57, bytes match: true",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:22.484Z",
+        "status": 206,
+        "contentRange": "bytes 0-4/57",
+        "bytesMatch": true
+      }
+    },
+    {
+      "id": "V15",
+      "expected": "Allowed browser origin succeeds; denied origin blocked by CORS",
+      "actual": "Initial wildcard CORS allowed both browser origins. After restrictive PutBucketCors (200), allowed 127.0.0.1 origin GET 200 and POST 204; denied localhost origin GET and POST rejected with browser TypeError.",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:31:49.271Z",
+      "observedThroughUtc": "2026-12-03T14:31:54.426Z",
+      "sanitizedStatus": {
+        "corsUpdate": 200,
+        "deniedGet": "browser TypeError",
+        "allowedPost": 204,
+        "allowedGet": 200,
+        "deniedPost": "browser TypeError"
+      },
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS"
+    },
+    {
+      "id": "V16",
+      "expected": "Delete twice leaves object absent",
+      "actual": "delete 204, repeat 204, Head 404",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:22.988Z",
+      "sanitizedStatus": 404,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V16",
+        "expected": "Delete twice leaves object absent",
+        "actual": "delete 204, repeat 204, Head 404",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:22.988Z",
+        "firstStatus": 204,
+        "repeatStatus": 204,
+        "headStatus": 404
+      }
+    },
+    {
+      "id": "V17",
+      "expected": "Upload started before authorization expiry but completed afterward is rejected",
+      "actual": "HTTPS multipart POST began before 2-second policy expiry, completed after expiry and returned 403 AccessDenied; Head returned 404",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:26:48.671Z",
+      "sanitizedStatus": 403,
+      "errorCode": "AccessDenied",
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS"
+    },
+    {
+      "id": "V18",
+      "expected": "Characterize late upload after cleanup attempt",
+      "actual": "delete 204; later POST 204; Head 200 Retryable reconciliation is required; a successful delete alone does not prevent a later authorized upload.",
+      "configuration": {
+        "project": "isolated D08-A Singapore project",
+        "bucket": "private disposable bucket",
+        "region": "ap-southeast-1",
+        "node": "24.22.3",
+        "awsSdk": "@aws-sdk/client-s3, @aws-sdk/s3-request-presigner, @aws-sdk/s3-presigned-post at 3.1184.0"
+      },
+      "executedAtUtc": "2026-12-03T14:25:23.585Z",
+      "sanitizedStatus": 200,
+      "errorCode": null,
+      "evidence": "provider-verification.md#provider-case-results",
+      "verdict": "PASS",
+      "details": {
+        "id": "V18",
+        "expected": "Characterize late upload after cleanup attempt",
+        "actual": "delete 204; later POST 204; Head 200",
+        "verdict": "PASS",
+        "atUtc": "2026-12-03T14:25:23.585Z",
+        "deleteStatus": 204,
+        "lateUploadStatus": 204,
+        "headStatus": 200,
+        "reconciliationNeeded": true
+      }
+    }
+  ],
+  "cleanup": {
+    "finalBucketObjects": 0,
+    "perCaseCleanupFailures": 0,
+    "projectDeletion": "kept for planning review at user request",
+    "perCaseDeletes": 16,
+    "checkedAtUtc": "2026-12-03T14:32:12.371Z",
+    "lateBrowserObjectsDeleted": 2,
+    "providerProjectRetained": true,
+    "disposableWorkspaceRemovedAtUtc": "2026-12-03T14:34:28.3215159Z",
+    "localCredentialCopyRemovedAtUtc": "2026-12-03T14:34:52.4521818Z"
+  }
+}
