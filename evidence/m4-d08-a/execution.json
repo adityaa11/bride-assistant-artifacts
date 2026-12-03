@@ -1,0 +1,432 @@
+{
+  "providerObjectsCreated": 0,
+  "providerRequests": 0,
+  "sourceFinalStatus": "clean",
+  "providerCases": [
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "S3 client connects and authenticates to isolated Neon bucket",
+      "id": "V01",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Provider accepts a presigned browser POST with exact key and size policy",
+      "id": "V02",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Provider accepts exactly 10485760 bytes",
+      "id": "V03",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Provider rejects 10485761 bytes",
+      "id": "V04",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Provider rejects an upload above a smaller reserved size",
+      "id": "V05",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Provider rejects changed key and policy fields",
+      "id": "V06",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Provider rejects an expired upload authorization",
+      "id": "V07",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Provider denies unsigned private object retrieval",
+      "id": "V08",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Provider supports HeadObject, GetObject and CopyObject with correct bytes",
+      "id": "V09",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Protected object SHA-256 equals verified incoming bytes",
+      "id": "V10",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Replay of incoming authorization cannot alter authoritative finalized bytes",
+      "id": "V11",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Browser authorization cannot write protected object key",
+      "id": "V12",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Concurrent finalization selects one authoritative object without stale overwrite",
+      "id": "V13",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Authorized private PDF URL serves requested byte range",
+      "id": "V14",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Browser enforces configured CORS origin, method and header rules",
+      "id": "V15",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Temporary object removal and repeated deletion behave safely",
+      "id": "V16",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Upload started before expiration but completed afterward has defined rejection or reconciliation behavior",
+      "id": "V17",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    },
+    {
+      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
+      "evidence": "scope-and-verdict.md#provider-access",
+      "verdict": "BLOCKED",
+      "expected": "Late upload and interrupted cleanup can be detected and reconciled",
+      "id": "V18",
+      "configuration": {
+        "awsSdkPackages": "3.1184.0",
+        "provider": "isolated Neon Object Storage: unavailable",
+        "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+        "node": "24.22.3"
+      },
+      "sanitizedStatus": null,
+      "executedAtUtc": null
+    }
+  ],
+  "schemaVersion": 1,
+  "overallVerdict": "BLOCKED",
+  "recordedAtUtc": "2026-12-03T14:02:25.2194739Z",
+  "contextCommit": "75086c1cb800e7b0596968a21b381dda764de7b3",
+  "productionResourcesTouched": false,
+  "sqlMigrationsRun": 0,
+  "runId": "DTV-M4-D08-A-2026-12-03",
+  "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
+  "contextHashes": [
+    {
+      "sha256": "e026fdff2120d6967f428dce108eb4cb8b577f54d486bb85bf5ae5311a16008f",
+      "path": "contexts/stack.md"
+    },
+    {
+      "sha256": "4bb970e7a13c0f73e8d1df258dd94501f5675e5f0e4abb3eea7fec9f036b06c0",
+      "path": "contexts/implementation/architecture.md"
+    },
+    {
+      "sha256": "7af7fbe036591867770ce2ed5916304a6f4e4fcaa871cf8888463a38e732a12e",
+      "path": "contexts/implementation/decisions.md"
+    },
+    {
+      "sha256": "ef21123ac5dfc125c1464fb34e1637c6d525ab5f02eca072a540665890a83ead",
+      "path": "contexts/implementation/decisions/PA-M2-T07-01-approved.md"
+    },
+    {
+      "sha256": "6e2c43caf8b72a6724bdea40cf08b17f011a8d737641e2cc1dd728e1019549ea",
+      "path": "evidence/m2-t06/H-M2-06-contract-v1.md"
+    },
+    {
+      "sha256": "71e8bbab2af6bb817d0adbe3a916c14c3cdb067380279242bcd79a5042759883",
+      "path": "evidence/m2-t07/H-M2-07-TECH-v2.md"
+    },
+    {
+      "sha256": "538336d93a7782853fb5230e702d51fb9109a552d958875cd69e578ecd49c176",
+      "path": "tickets/m4-evidence-publishing/proof-controls-proposal.md"
+    }
+  ],
+  "sourceHashes": [
+    {
+      "sha256": "2156e36cda3f2d7e675b02ecbeef3f1af2c681c12c23f8b73a033cc00fd622b1",
+      "path": "AGENTS.md"
+    },
+    {
+      "sha256": "cae966f5e9cf82c012e133c482ffd50f20405600ae915b43d6e4eb7ab871cafd",
+      "path": "package.json"
+    },
+    {
+      "sha256": "e391da15a356e1460d0d8d5e98578a3fceffa5f8cdcae9a826078ba2de23b75b",
+      "path": "package-lock.json"
+    },
+    {
+      "sha256": "835d540d2546e48614995703c0cd069a4a835718283715352e5327d80f5eec11",
+      "path": "next.config.ts"
+    },
+    {
+      "sha256": "7c350e9711e5d958df3a8a4fca6932234c74a373efbe4cfd9921201a9bf7938c",
+      "path": "shared/document-store.ts"
+    },
+    {
+      "sha256": "84d0693c907e220e47ddce1a5d75811dd98b550fa9dcf97ceda12d30517e0218",
+      "path": "shared/server/local-document-store.ts"
+    },
+    {
+      "sha256": "0db3e84596a15489edfa42d6bbee66ddce795f57b741efd781f888298b08fcfe",
+      "path": "shared/proof-policy.ts"
+    },
+    {
+      "sha256": "a30c4cb2c3764f1cfba11f868988ad2b305f3e450d7156dae995b8275a971596",
+      "path": "shared/server/database.mjs"
+    },
+    {
+      "sha256": "bc158223280483552b272f7a14a926e8cc5d6dcf44e2eb2321f0ccfbd9d1df7b",
+      "path": "shared/server/database.d.mts"
+    }
+  ],
+  "sourceInitialStatus": "clean",
+  "localChecks": [
+    {
+      "name": "locked baseline npm ci",
+      "verdict": "PASS",
+      "detail": "385 packages installed under Node 24.22.3 with engine-strict and ignore-scripts",
+      "id": "L01"
+    },
+    {
+      "name": "three AWS SDK packages",
+      "verdict": "PASS",
+      "detail": "3.1184.0 each; 27 packages added; npm ls depth=0 resolves all three",
+      "id": "L02"
+    },
+    {
+      "name": "TypeScript typecheck",
+      "verdict": "PASS",
+      "detail": "tsc --noEmit exit 0",
+      "id": "L03"
+    },
+    {
+      "name": "Next production build",
+      "verdict": "PASS",
+      "detail": "initial sandbox junction permission failure; rerun with junction permission compiled, typechecked and generated 33 static pages",
+      "id": "L04"
+    },
+    {
+      "name": "local proof lifecycle",
+      "verdict": "PASS",
+      "detail": "scripts/m2-t07-proof-expiry.mjs reported PASS",
+      "id": "L05"
+    },
+    {
+      "name": "local DocumentStore contract",
+      "verdict": "PASS",
+      "detail": "scripts/t18-document-contract.mjs reported PASS",
+      "id": "L06"
+    },
+    {
+      "name": "synthetic offline SDK signing",
+      "verdict": "PASS",
+      "detail": "POST policy contains content-length-range 1..10485760 and exact key; PUT signed headers content-length; GET signed host; 300-second expiry",
+      "id": "L07"
+    },
+    {
+      "name": "npm advisory scan",
+      "verdict": "FAIL",
+      "detail": "one critical cross-spawn 7.0.6 advisory GHSA-ghv9-86vm-4v8m; present in original lockfile, not introduced by AWS SDK addition",
+      "id": "L08"
+    }
+  ],
+  "cleanup": {
+    "temporaryWorkspaceRemoved": true,
+    "temporaryWorkspaceRemovalVerifiedAtUtc": "2026-12-03T14:02:47.4464670Z",
+    "providerResourcesCreated": 0,
+    "providerCleanup": "not applicable",
+    "sourceCommitUnchanged": true,
+    "sourceStatusUnchanged": true,
+    "sourceHashMismatches": 0,
+    "contextHashMismatches": 0
+  }
+}

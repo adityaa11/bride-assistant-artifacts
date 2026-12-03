@@ -1,0 +1,28 @@
+{
+  "registry": "https://registry.npmjs.org",
+  "packages": [
+    {
+      "name": "@aws-sdk/client-s3",
+      "integrity": "sha512-pRLgde7S+erh1XIol1JrUVzSvIWufALwnEU/eWdOQ/l1Rx+rlYVkHQMsEpFHbSld3r2I7PDuiCF7bXkvVUY9mg==",
+      "version": "3.1184.0",
+      "nodeEngine": ">=20.0.0",
+      "resolved": "https://registry.npmjs.org/@aws-sdk/client-s3/-/client-s3-3.1184.0.tgz"
+    },
+    {
+      "name": "@aws-sdk/s3-request-presigner",
+      "integrity": "sha512-hO7gcSw4Q/5mCQGNtDN9h98ALKjsssUMmK3MpvhsFchaBTMMFxg+gp/GxFtECt+1yWtOyaFjfc0E69ZtoTrHAg==",
+      "version": "3.1184.0",
+      "nodeEngine": ">=20.0.0",
+      "resolved": "https://registry.npmjs.org/@aws-sdk/s3-request-presigner/-/s3-request-presigner-3.1184.0.tgz"
+    },
+    {
+      "name": "@aws-sdk/s3-presigned-post",
+      "integrity": "sha512-eanqoJQM0qPuI9jbQBfdPheW1DSvf775OgMbqgweJTDWzJWeAKDXGDjYsfRXXCpB53QrXEPH+KytAQIU8QvK3g==",
+      "version": "3.1184.0",
+      "nodeEngine": ">=20.0.0",
+      "resolved": "https://registry.npmjs.org/@aws-sdk/s3-presigned-post/-/s3-presigned-post-3.1184.0.tgz"
+    }
+  ],
+  "originalLockfileSha256": "e391da15a356e1460d0d8d5e98578a3fceffa5f8cdcae9a826078ba2de23b75b",
+  "recordedAtUtc": "2026-12-03T14:02:25.2194739Z"
+}
