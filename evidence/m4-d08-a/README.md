@@ -1,6 +1,6 @@
 # DTV-M4-D08-A evidence index
 
-**Verdict: BLOCKED** pending isolated Neon Object Storage access. Local dependency, typecheck, build and disposable byte checks passed; the original lockfile has one existing critical npm advisory. No provider case was executed.
+**Verdict: BLOCKED** pending a designated isolated Neon Object Storage test resource. Local dependency, typecheck, build and disposable byte checks passed; the original lockfile has one existing critical npm advisory. No provider case was executed.
 
 - [Scope, source binding, findings and recommendation](scope-and-verdict.md)
 - [Machine-readable local results and V01–V18 case records](execution.json)
@@ -11,3 +11,4 @@
 This is verification-only evidence. It does not authorize GO M4, SQL migrations, production activation or a change to the approved stack.
 
 - [Cleanup and repository cleanliness](cleanup.md)
+

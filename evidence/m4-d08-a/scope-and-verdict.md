@@ -22,7 +22,7 @@ The lockfile records npm registry tarball URLs and SHA-512 integrity values for 
 
 ## Provider access
 
-No isolated Neon Object Storage endpoint, bucket or credential variables were present in the process environment or in the inspected local env-file key names. No provider request was made. V01–V18 are all **BLOCKED**; [execution.json](execution.json) records each expected result, absence of an actual result, configuration, timestamp of assessment, null response status and evidence reference. No file-size boundary, POST policy enforcement, replay behavior, protected-key isolation, CORS, range, conditional write or deletion claim is established. In particular, the synthetic signing probe cannot show that Neon accepts or enforces POST conditions.
+The first-pass inspection checked process variables and local env-file key names, but missed the ignored `.local-storage/m2-local/` operator directory. A follow-up inspection found the original M2-T01 production-branch endpoint and branch-scoped read/write credential files there, matching [H-M2-01](../m2-t01/H-M2-01-topology-v1.md). Those production resources are excluded by the DTV brief. No separate isolated Neon endpoint, bucket or test credential was identified, and no provider request was made. V01–V18 are all **BLOCKED**; [execution.json](execution.json) records each expected result, absence of an actual result, configuration, timestamp of assessment, null response status and evidence reference. No file-size boundary, POST policy enforcement, replay behavior, protected-key isolation, CORS, range, conditional write or deletion claim is established. In particular, the synthetic signing probe cannot show that Neon accepts or enforces POST conditions.
 
 ## Capability and security assessment
 
@@ -39,3 +39,4 @@ Do not freeze SQL-01.D08-A or approve M4-W01 from this run. Obtain isolated, syn
 - [AWS SDK v3 S3 examples](https://docs.aws.amazon.com/sdk-for-javascript/v3/developer-guide/javascript_s3_code_examples.html): presigned PUT, range reads and SDK usage.
 - [AWS conditional writes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes.html): If-None-Match and concurrent behavior for AWS S3.
 - [AWS CORS](https://docs.aws.amazon.com/AmazonS3/latest/userguide/cors.html): browser checks are separate from bucket ACLs and policies.
+

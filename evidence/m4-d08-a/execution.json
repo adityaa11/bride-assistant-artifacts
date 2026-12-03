@@ -4,7 +4,7 @@
   "sourceFinalStatus": "clean",
   "providerCases": [
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -12,7 +12,7 @@
       "id": "V01",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -20,7 +20,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -28,7 +28,7 @@
       "id": "V02",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -36,7 +36,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -44,7 +44,7 @@
       "id": "V03",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -52,7 +52,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -60,7 +60,7 @@
       "id": "V04",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -68,7 +68,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -76,7 +76,7 @@
       "id": "V05",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -84,7 +84,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -92,7 +92,7 @@
       "id": "V06",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -100,7 +100,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -108,7 +108,7 @@
       "id": "V07",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -116,7 +116,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -124,7 +124,7 @@
       "id": "V08",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -132,7 +132,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -140,7 +140,7 @@
       "id": "V09",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -148,7 +148,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -156,7 +156,7 @@
       "id": "V10",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -164,7 +164,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -172,7 +172,7 @@
       "id": "V11",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -180,7 +180,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -188,7 +188,7 @@
       "id": "V12",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -196,7 +196,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -204,7 +204,7 @@
       "id": "V13",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -212,7 +212,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -220,7 +220,7 @@
       "id": "V14",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -228,7 +228,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -236,7 +236,7 @@
       "id": "V15",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -244,7 +244,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -252,7 +252,7 @@
       "id": "V16",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -260,7 +260,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -268,7 +268,7 @@
       "id": "V17",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -276,7 +276,7 @@
       "executedAtUtc": null
     },
     {
-      "actual": "No provider request executed: no isolated Neon Object Storage endpoint, bucket, and credentials were available in the inspected environment.",
+      "actual": "No provider request executed. M2-T01 production-branch Neon credentials were found later in ignored operator files, but no isolated D08-A test resource was identified; production resources are excluded.",
       "assessedAtUtc": "2026-12-03T14:02:25.2194739Z",
       "evidence": "scope-and-verdict.md#provider-access",
       "verdict": "BLOCKED",
@@ -284,7 +284,7 @@
       "id": "V18",
       "configuration": {
         "awsSdkPackages": "3.1184.0",
-        "provider": "isolated Neon Object Storage: unavailable",
+        "provider": "isolated Neon Object Storage: not identified; M2-T01 production branch excluded",
         "sourceCommit": "41f59e58c7bd4cb2a2f03259f6a172cc5f593ec5",
         "node": "24.22.3"
       },
@@ -421,12 +421,16 @@
   ],
   "cleanup": {
     "temporaryWorkspaceRemoved": true,
-    "temporaryWorkspaceRemovalVerifiedAtUtc": "2026-12-03T14:02:47.4464670Z",
+    "temporaryWorkspaceRemovalVerifiedAtUtc": "2026-12-03T14:02:47.446467Z",
     "providerResourcesCreated": 0,
     "providerCleanup": "not applicable",
     "sourceCommitUnchanged": true,
     "sourceStatusUnchanged": true,
     "sourceHashMismatches": 0,
     "contextHashMismatches": 0
+  },
+  "postRunCorrection": {
+    "atUtc": "2026-12-03T14:09:03.7879385Z",
+    "finding": "M2-T01 production-branch endpoint and storage credential files exist in ignored .local-storage/m2-local; first-pass access inspection missed this directory. No isolated D08-A resource was identified and no provider call was made."
   }
 }
